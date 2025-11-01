@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kunbernetes-demo-api-service
+  labels:
+    app: kunbernetes-demo-api
+spec:
+  selector: 
+    app: kunbernetes-demo-api
+  ports:
+   - protocol: TCP
+     port: 3000
+     targetPort: 3000
+  type: NodePort
